@@ -68,7 +68,18 @@ npm run preview
 
 Vite outputs the static site to `dist/`.
 
-## 5. Deploy to Vercel
+## 5. Deploy to GitHub Pages
+
+The GitHub Actions workflow builds the production site and publishes `dist` whenever you push to the `master` branch. It does not run the Vite development server.
+
+1. Push this project to `https://github.com/kingnstar/sahista_birthday`.
+2. In the repository, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**.
+3. Open the **Actions** tab. The first deployment starts after a push to `master`; you can also run **Deploy to GitHub Pages** manually with **Run workflow**.
+4. Once the workflow succeeds, open the Pages URL shown in the deployment job. It will be `https://kingnstar.github.io/sahista_birthday/`.
+
+GitHub Actions installs dependencies with `npm ci`, runs `npm run build`, and deploys the generated `dist/` folder. For local development, continue using `npm run dev`.
+
+## 6. Deploy to Vercel
 
 ### Option A: GitHub (recommended)
 
@@ -93,7 +104,7 @@ Follow the prompts. For a production deployment:
 vercel --prod
 ```
 
-## 6. Accessibility and privacy notes
+## 7. Accessibility and privacy notes
 
 - Keyboard-operable buttons and visible focus indicators are included.
 - The UI respects `prefers-reduced-motion` for the main transitions and typewriter effect.
