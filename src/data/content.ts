@@ -32,8 +32,8 @@ export const content = {
   musicLabel: 'A song for us',
   musicPlayLabel: 'Play music',
   musicPauseLabel: 'Pause music',
-  musicMissingTitle: 'Add your song at public/music/our-song.mp3',
-  musicPath: '/music/our-song.mp3',
+  musicMissingTitle: 'Unable to load public/music/Aarzu.mp3',
+  musicPath: 'music/Aarzu.mp3',
   // Add images to public/photos and put their paths here, e.g. '/photos/first-date.jpg'.
   photos: [] as string[],
   photoAltPrefix: 'A memory of Sahista and Sahil',

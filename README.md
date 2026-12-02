@@ -56,7 +56,7 @@ Use compressed images around 200–500 KB each where practical. The gallery appe
 ### Add background music
 
 1. Use an audio file you have the right to use, such as a song you own or have permission to share.
-2. Put it at `public/music/our-song.mp3` (or change `musicPath`).
+2. The current song is at `public/music/Aarzu.mp3`; change `musicPath` in `src/data/content.ts` if you replace it.
 3. The site does not autoplay. Sahista must press **Play music**.
 
 ## 4. Production build
